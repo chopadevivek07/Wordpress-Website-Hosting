@@ -124,13 +124,13 @@ server {
 
 ![](/Images/Screenshot%20(289).png)
 
-![](/Images/Screenshot%20(289).png)
+![](/Images/Screenshot%20(290).png)
 
 ## 🛠 Step 9: Access WORDPRESS Website
 
 ![](/Images/Screenshot%20(293).png)
 
-![](/Images/Screenshot%20(295).png)
+![](/Images/Screenshot%20(290).png)
 
 ## 🛠 Create Pages In Wordpress Means Create Posts
 
